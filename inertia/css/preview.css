@@ -1,0 +1,13 @@
+:is([data-scope="select"], [data-scope="field"]:not(:has([data-scope="file-upload"])))[data-part="root"] {
+	max-width: 320px;
+	width: 100%;
+
+	[data-part="trigger"] {
+		width: 100%;
+	}
+}
+
+[data-scope="field"][data-part='root'] {
+	max-width: 480px;
+	width: 100%;
+}

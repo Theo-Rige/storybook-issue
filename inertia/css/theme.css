@@ -1,0 +1,158 @@
+:root {
+	color-scheme: light;
+
+	/* Primitives */
+	/* Neutral */
+	--neutral-00: #ffffff;
+	--neutral-50: #fafafa;
+	--neutral-100: #f5f5f5;
+	--neutral-200: #e9eaeb;
+	--neutral-300: #d5d7da;
+	--neutral-400: #a4a7ae;
+	--neutral-500: #717680;
+	--neutral-600: #535862;
+	--neutral-700: #414651;
+	--neutral-800: #252b37;
+	--neutral-900: #181d27;
+	--neutral-950: #0a0d12;
+
+	/* Brand */
+	--brand-50: #f4f6f4;
+	--brand-100: #e2e9e1;
+	--brand-200: #c6d4c8;
+	--brand-300: #a0b5a3;
+	--brand-400: #75927a;
+	--brand-500: #4e6a54;
+	--brand-600: #405b46;
+	--brand-700: #34483a;
+	--brand-800: #2a3b2e;
+	--brand-900: #233127;
+	--brand-950: #131814;
+
+	/* Entities */
+	/* Cat */
+	--cat-100: #d1e9ff;
+	--cat-200: #b2ddff;
+	--cat-300: #84caff;
+	--cat-950: #102a56;
+
+	/* Dog */
+	--dog-100: #fdead7;
+	--dog-200: #f9dbaf;
+	--dog-300: #f7b27a;
+	--dog-950: #511c10;
+
+	/* Host */
+	--host-100: #f4ebff;
+	--host-200: #e9d7fe;
+	--host-300: #d6b8fb;
+	--host-950: #2c1c5f;
+
+	/* NAC */
+	--nac-100: #fef7c3;
+	--nac-200: #feee95;
+	--nac-300: #fde272;
+	--nac-950: #542c0d;
+
+	/* AF */
+	--af-100: #e4f8cc;
+	--af-200: #d0f8ab;
+	--af-300: #a6ef67;
+	--af-950: #15290a;
+
+	/* Success */
+	--success-50: #ecfdf3;
+	--success-100: #dcfae6;
+	--success-200: #abefc6;
+	--success-300: #75e0a7;
+	--success-400: #47cd89;
+	--success-500: #17b26a;
+	--success-600: #079455;
+	--success-700: #067647;
+	--success-800: #085d34;
+	--success-900: #074d31;
+	--success-950: #053321;
+
+	/* Warning */
+	--warning-50: #fffaeb;
+	--warning-100: #fef0c7;
+	--warning-200: #fedf89;
+	--warning-300: #fec84b;
+	--warning-400: #fdb022;
+	--warning-500: #f79009;
+	--warning-600: #dc6803;
+	--warning-700: #b54708;
+	--warning-800: #93370d;
+	--warning-900: #7a2e0e;
+	--warning-950: #4e1d09;
+
+	/* Error */
+	--error-50: #fef3f2;
+	--error-100: #fee4e2;
+	--error-200: #fecdca;
+	--error-300: #fda29b;
+	--error-400: #f97066;
+	--error-500: #f04438;
+	--error-600: #d92d20;
+	--error-700: #b42318;
+	--error-800: #912018;
+	--error-900: #7a271a;
+	--error-950: #55160c;
+
+	/* Tokens */
+	/* Texts */
+	--text-primary: light-dark(var(--neutral-900), var(--neutral-50));
+	--text-secondary: light-dark(var(--neutral-700), var(--neutral-300));
+	--text-tertiary: light-dark(var(--neutral-600), var(--neutral-400));
+	--text-quaternary: light-dark(var(--neutral-500), var(--neutral-600));
+	--text-solid-primary: light-dark(var(--neutral-50), var(--neutral-900));
+	--text-solid-secondary: light-dark(var(--neutral-300), var(--neutral-700));
+	--text-brand-primary: light-dark(var(--brand-900), var(--brand-50));
+	--text-brand-secondary: light-dark(var(--brand-700), var(--brand-300));
+	--text-brand-tertiary: light-dark(var(--brand-600), var(--brand-400));
+	--text-success-primary: light-dark(var(--success-600), var(--success-400));
+	--text-warning-primary: light-dark(var(--warning-600), var(--warning-400));
+	--text-error-primary: light-dark(var(--error-600), var(--error-400));
+
+	/* Borders */
+	--border-primary: light-dark(var(--neutral-300), var(--neutral-700));
+	--border-secondary: light-dark(var(--neutral-200), var(--neutral-900));
+	--border-brand-primary: light-dark(var(--brand-500), var(--brand-400));
+	--border-brand-secondary: light-dark(var(--brand-300), var(--brand-600));
+	--border-success-primary: light-dark(var(--success-300), var(--success-800));
+	--border-warning-primary: light-dark(var(--warning-300), var(--warning-800));
+	--border-error-primary: light-dark(var(--error-300), var(--error-800));
+
+	/* Foregrounds */
+	--foreground-primary: light-dark(var(--neutral-900), var(--neutral-00));
+	--foreground-secondary: light-dark(var(--neutral-700), var(--neutral-300));
+	--foreground-tertiary: light-dark(var(--neutral-600), var(--neutral-400));
+	--foreground-quaternary: light-dark(var(--neutral-400), var(--neutral-600));
+	--foreground-solid-primary: light-dark(var(--neutral-50), var(--neutral-900));
+	--foreground-solid-secondary: light-dark(var(--neutral-300), var(--neutral-700));
+	--foreground-brand-primary: light-dark(var(--brand-900), var(--brand-50));
+	--foreground-brand-secondary: light-dark(var(--brand-700), var(--brand-300));
+	--foreground-brand-tertiary: light-dark(var(--brand-600), var(--brand-400));
+	--foreground-success-primary: light-dark(var(--success-700), var(--success-300));
+	--foreground-warning-primary: light-dark(var(--warning-700), var(--warning-300));
+	--foreground-error-primary: light-dark(var(--error-700), var(--error-300));
+
+	/* Backgrounds */
+	--background-primary: light-dark(var(--neutral-00), var(--neutral-950));
+	--background-secondary: light-dark(var(--neutral-50), var(--neutral-900));
+	--background-tertiary: light-dark(var(--neutral-100), var(--neutral-800));
+	--background-solid-primary: light-dark(var(--neutral-950), var(--neutral-00));
+	--background-solid-secondary: light-dark(var(--neutral-900), var(--neutral-100));
+	--background-brand-primary: light-dark(var(--brand-50), var(--brand-900));
+	--background-brand-secondary: light-dark(var(--brand-100), var(--brand-800));
+	--background-brand-solid: light-dark(var(--brand-600), var(--brand-600));
+	--background-brand-solid_hover: light-dark(var(--brand-700), var(--brand-500));
+	--background-success-primary: light-dark(var(--success-100), var(--success-950));
+	--background-warning-primary: light-dark(var(--warning-100), var(--warning-950));
+	--background-error-primary: light-dark(var(--error-100), var(--error-950));
+	--background-overlay: rgb(from var(--neutral-950) r g b / 0.5);
+
+	/* Radius */
+	--radius: 4px;
+	--radius-lg: 8px;
+}
